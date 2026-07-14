@@ -1,0 +1,4 @@
+interface:
+  display_name: "LaoA-Card skill"
+  short_description: "将单张卡图转换为连续浮雕 PBR 材质与互动卡片网页"
+  default_prompt: "Use $laoa-card to turn this card artwork into a continuous-relief PBR interactive card website."
